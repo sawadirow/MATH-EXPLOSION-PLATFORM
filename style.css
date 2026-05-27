@@ -1,0 +1,17 @@
+.glass {
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(28px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.glow {
+    box-shadow: 0 0 30px -8px rgb(167 139 250);
+}
+
+.text-glow {
+    text-shadow: 0 0 20px rgb(167 139 250);
+}
+
+canvas {
+    image-rendering: crisp-edges;
+}
